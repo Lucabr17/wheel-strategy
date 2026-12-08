@@ -1,4 +1,7 @@
-streamlit>=1.37
+streamlit>=1.50
 pandas
 yfinance
 gspread
+altair
+pytesseract
+Pillow
