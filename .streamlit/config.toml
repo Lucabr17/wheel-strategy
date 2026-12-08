@@ -4,3 +4,7 @@ primaryColor = "#A9CDE7"
 backgroundColor = "#0B0F14"
 secondaryBackgroundColor = "#161D26"
 textColor = "#E8EDF2"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
